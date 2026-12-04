@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-04",
+ "no": 33,
+ "summary": "부산을 찾은 외국인 관광객이 1~10월 444만1778명으로 47.1% 늘어 처음으로 두 달 앞서 연간 목표 400만 명을 넘었고, 10월 일본을 찾은 한국인은 19.4% 늘었습니다. 해외에서는 IHG가 미드스케일 브랜드 가너의 인도 첫 호텔을 열었고, 미국 하원은 '미국 프랜차이즈법'을 231 대 187로 통과시켰습니다.",
+ "numbers": [
+  {"value": "444만1778", "unit": "명", "label": "부산 1~10월 외국인 관광객"},
+  {"value": "19.4", "unit": "%", "label": "10월 방일 한국인 증가율"},
+  {"value": "349", "unit": "개", "label": "서울MICE얼라이언스 회원사"},
+  {"value": "72", "unit": "실", "label": "IHG 가너 호텔 쿠치(인도 1호점) 객실"}
+ ],
+ "domestic": [
+  {
+   "tag": "관광객 현황",
+   "title": "해외여행 줄여도 일본은 못 참지…10명 중 4명, 엔저 타고 日 갔다",
+   "url": "https://www.news1.kr/industry/hotel-tourism/6375309",
+   "summary": "10월 국민 해외관광객은 전년 동월보다 1.4% 줄었지만 일본을 찾은 한국인은 19.4% 늘었습니다. 같은 달 태국·베트남·필리핀행은 두 자릿수 감소를 보였고, 일본은 패키지와 호텔 예약도 늘었습니다.",
+   "source": "뉴스1",
+   "time": "12.04 07:27"
+  },
+  {
+   "tag": "지역별 관광 현황",
+   "title": "'부산 외국인 관광객' 400만 명 돌파…체류형 관광 정책 강화",
+   "url": "https://www.newspim.com/news/view/20261204000092",
+   "summary": "부산시는 1~10월 외국인 관광객이 444만1778명으로 전년 동기보다 47.1% 늘어, 연간 목표 400만 명을 처음으로 두 달 앞서 넘었다고 4일 밝혔습니다. 같은 기간 외국인 카드 소비액은 1조1544억 원으로 51.8% 늘어 서울에 이어 전국 2위였고, 업종별로는 쇼핑 48%, 식음료 21.9%, 숙박 7.4% 등이었습니다. 김해국제공항 입국자는 190만1000명으로 47.9% 늘었습니다.",
+   "source": "뉴스핌",
+   "time": "12.04 08:46"
+  },
+  {
+   "tag": "기타",
+   "title": "서울관광재단, '2026 서울MICE얼라이언스 연례총회' 개최… 민관 협력 기반 및 내년도 사업 방향 공유",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108723",
+   "summary": "서울관광재단은 3일 풀만 앰배서더 서울 이스트폴에서 '2026 서울MICE얼라이언스 연례총회'를 열었고 회원사와 업계 관계자 269명이 참석했다고 4일 밝혔습니다. 서울시와 재단이 운영하는 서울MICE얼라이언스(SMA)에는 현재 349개 회원사가 참여하고 있습니다. 총회에서는 2026년 운영 성과와 2027년 활동 계획이 발표됐습니다.",
+   "source": "디스커버리뉴스",
+   "time": "12.04 09:09"
+  },
+  {
+   "tag": "기타",
+   "title": "하나투어, 오픈AI AI 에이전트 '닷츠' 연동… 대화형 패키지 상품 탐색·비교 지원",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108728",
+   "summary": "하나투어가 오픈AI의 챗GPT 기반 AI 에이전트 '닷츠(dots)'와 연동해 대화형 패키지 상품 탐색·비교를 지원합니다. 이용자가 출발일·여행 기간·여행 방식을 입력하면 조건에 맞는 패키지의 항공·숙소·일자별 일정을 비교할 수 있고, 최종 확정과 결제는 하나투어 홈페이지에서 진행됩니다. 연동 상품군은 '하나팩 2.0', '우리끼리', '밍글링투어' 등입니다.",
+   "source": "디스커버리뉴스",
+   "time": "12.04 09:30"
+  }
+ ],
+ "overseas": [
+  {
+   "tag": "글로벌 호텔 브랜드 · 아시아",
+   "title": "IHG Debuts Garner Hotel Kutch, First in India",
+   "url": "https://hospitalitybizindia.com/uncategorized/ihg-debuts-garner-hotel-kutch-first-in-india/",
+   "summary": "IHG 호텔앤리조트와 유나이티드 호스피탈리티 매니지먼트(UHM)가 인도 구자라트주에 72실 규모 '가너 호텔 쿠치'를 열었습니다. IHG 미드스케일 브랜드 가너의 인도 첫 호텔로, IHG 프랜차이즈 계약 아래 UHM이 운영합니다. 인도에서는 가너 호텔 8곳이 추가로 개발 중입니다.",
+   "source": "Hospitality Biz India",
+   "time": "12.04 04:24"
+  },
+  {
+   "tag": "기타 · 미주",
+   "title": "HN Brief: Hotels Weigh Buying Their Own Name in Google Ads, AI Agents Skip the Ads Altogether, and Luxury Guests Pick the Loyalty Program Before the Hotel",
+   "url": "https://www.hospitalitynet.org/editorial/4135849/hotels-weigh-buying-their-own-name-in-google-ads-ai-agents-skip-the-ads-altogether-and-luxury-guests-pick-the-loyalty-program-before-the-hotel",
+   "summary": "미국 하원이 호텔 등 프랜차이즈 업계가 지지해 온 '미국 프랜차이즈법(American Franchise Act)'을 231 대 187로 통과시켰습니다. 오페르토 집계에 따르면 올해 31일간 호텔 20만4,000곳의 브랜드 검색어를 겨냥한 구글 광고가 110만 건이었고, 약 80%가 OTA 제휴사 중심의 소수 사이트에서 나왔습니다. GHA 조사에서는 럭셔리 여행객의 63%가 호텔 브랜드보다 로열티 프로그램을 먼저 고른다고 답했습니다.",
+   "source": "Hospitality Net",
+   "time": "12.04 00:36"
+  },
+  {
+   "tag": "기타 · 미주",
+   "title": "JLL Arranges Wells Fargo Construction Financing for 170-Room Strider Hotel at Boston Landing",
+   "url": "https://bostonrealestatetimes.com/jll-arranges-wells-fargo-construction-financing-for-170-room-strider-hotel-at-boston-landing/",
+   "summary": "JLL 캐피털 마켓이 보스턴 브라이턴의 보스턴 랜딩에 개발 중인 170실 규모 라이프스타일 호텔 '스트라이더 호텔'의 웰스파고 건설자금 조달을 주선했습니다. 9층, 약 12만7,000제곱피트 규모로 힐튼 큐리오 컬렉션 브랜드를 달고 HHM 호텔스가 운영하며, 2027년 3월 개관 예정입니다. 자금은 매스디벨롭먼트가 발행하고 웰스파고가 매입한 과세 채권 방식입니다.",
+   "source": "Boston Real Estate Times",
+   "time": "12.04 02:51"
+  }
+ ]
+}
