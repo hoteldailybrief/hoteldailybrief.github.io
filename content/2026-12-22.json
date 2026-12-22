@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-22",
+ "no": 39,
+ "summary": "반얀그룹이 국내 첫 해안형 리조트 '반얀트리 부산 해운대'를 내년 1월 11일 정식 개장하고 22일부터 195개 전 객실 예약을 받으며, 지난해 외국인 환자 유치 실적은 201만명을 넘어 처음 200만명대에 올라섰습니다. 해외에서는 WTTC가 2027년 국제 출장 입국자가 11.2% 늘 것으로 전망했고, B&B HOTELS는 프랑스 브르타뉴에 154실을 더했습니다.",
+ "numbers": [
+  {"value": "195", "unit": "실", "label": "반얀트리 부산 해운대 객실 수(전 객실 오션뷰·전용 풀)"},
+  {"value": "201", "unit": "만명", "label": "지난해 국내 외국인 환자 유치 실적(201만1822명)"},
+  {"value": "22", "unit": "개", "label": "신라면세점이 2030년까지 운영할 창이공항 매장 수"},
+  {"value": "11.2", "unit": "%", "label": "WTTC 전망 2027년 국제 출장 입국자 증가율"}
+ ],
+ "domestic": [
+  {
+   "tag": "국내 신규 호텔",
+   "title": "부산 기장에 '반얀트리' 첫 해안 리조트 개장… 195개 객실 모두 바다 보며 쉰다",
+   "url": "https://view.asiae.co.kr/article/2026122208592306380",
+   "summary": "반얀그룹이 부산 기장 해안에 국내 첫 해안형 리조트 '반얀트리 부산 해운대'를 내년 1월 11일 정식 개장하고 22일부터 공식 홈페이지에서 객실 예약을 받습니다. 195개 객실 모두 바다 전망과 전용 풀을 갖췄으며 세레니티 스위트, 회원 전용 아너스 스위트, 독채형 풀 빌라(16채)로 구성됩니다. 식음시설은 레스토랑과 바 등 7곳이며, 아너스 멤버십은 등기형 공유제 방식입니다.",
+   "source": "아시아경제",
+   "time": "12.22 08:59"
+  },
+  {
+   "tag": "관광객 현황",
+   "title": "서울은 피부과, 광주·강원은 건강검진…외국인 환자 200만 시대 '의료지도'",
+   "url": "https://news.mtn.co.kr/article/2026122209042530920",
+   "summary": "한국보건산업진흥원 '2025년 외국인환자 유치실적 통계분석 보고서'에 따르면 지난해 외국인 환자는 201만1822명으로 전년보다 71.9% 늘어 처음 200만명을 넘었습니다. 이 가운데 87.2%가 서울 의료기관을 이용했고, 전국 피부과 진료 비중은 62.9%(2019년 14.4%)였습니다. 17개 시도 중 11곳에서는 내과통합·검진센터·한방통합이 1위를 차지했습니다.",
+   "source": "MTN 머니투데이방송",
+   "time": "12.22 09:27"
+  },
+  {
+   "tag": "기타",
+   "title": "해외 호텔 예약하던 아고다, 韓모텔·올리브영에 꽂힌 이유",
+   "url": "https://www.news1.kr/industry/hotel-tourism/6394054",
+   "summary": "글로벌 OTA 아고다의 알렉스 박 한국 지사장 인터뷰 기사입니다. 아고다는 국내 모텔 및 올리브영 등 국내 브랜드와의 협업을 확대하고 있으며, 박 지사장은 AI 변화에 적극 대응하겠다고 밝혔습니다. 아고다의 한국 상담 인력은 200명을 넘었고, 소비자 신뢰 확보가 과제로 제시됐습니다.",
+   "source": "뉴스1",
+   "time": "12.22 06:05"
+  },
+  {
+   "tag": "기타",
+   "title": "신라免, 창이공항 면세사업 2년 연장…2030년까지 운영",
+   "url": "https://view.asiae.co.kr/article/2026122208311605758",
+   "summary": "호텔신라 계열 신라면세점 싱가포르 법인이 창이공항그룹(CAG)과 화장품·향수 면세사업 운영 계약을 연장했다고 22일 밝혔습니다. 2028년 4월 1일부터 2030년 3월 31일까지 창이공항 4개 터미널에서 22개 매장(약 7700㎡)을 운영합니다. 기존 130여 개 브랜드에 신규 브랜드를 더하고 체험형 뷰티 라운지와 24시간 선물 서비스를 도입합니다.",
+   "source": "아시아경제",
+   "time": "12.22 08:39"
+  },
+  {
+   "tag": "기타",
+   "title": "켄싱턴호텔앤리조트, 전국 11곳서 '새해맞이 홀리데이 다이닝'",
+   "url": "https://www.newspim.com/news/view/20261222000122",
+   "summary": "이랜드파크가 운영하는 켄싱턴호텔앤리조트가 객실과 식사를 묶은 '홀리데이 다이닝' 기획전을 내년 2월 28일까지 엽니다. 여의도·설악·평창·광안리 등 호텔 4곳과 설악비치·경주·서귀포 등 리조트 7곳에서 이용할 수 있습니다. 가격은 여의도·설악 25만9900원부터, 설악비치 13만9900원부터, 광안리 14만9900원부터입니다.",
+   "source": "뉴스핌",
+   "time": "12.22 08:20"
+  }
+ ],
+ "overseas": [
+  {
+   "tag": "글로벌 호텔 브랜드 · 유럽",
+   "title": "360° Global Hospitality News | 21 December 2026 – From Guadeloupe to Quebec via Madrid, Berlin and Beijing",
+   "url": "https://thehospitalitytribune.com/global-hospitality-news-21-december-2026",
+   "summary": "B&B HOTELS가 프랑스 피니스테르에 B&B HOTEL Landivisiau Porte du Léon(69실)과 B&B HOTEL Brest Arena(85실)를 더해 154실을 늘렸으며, 피니스테르 11곳·브르타뉴 25곳 체제가 됐습니다. 과들루프 르물에서는 아코르의 4성급 Pullman Royal Key Wellness가 운영사에 열쇠를 넘겨받아 2027년 11월 개관할 예정입니다. 스페인 히혼에서는 Transitions Europe SCPI가 B&B Hotels가 운영하는 약 90실 Begoña Park를 인수했습니다.",
+   "source": "The Hospitality Tribune",
+   "time": "12.22 01:57"
+  },
+  {
+   "tag": "기타 · 글로벌",
+   "title": "HN Brief: Hotel Software Gets a 2027 Security Deadline, Business Travel Adds 21 Million Arrivals, and Service Recovery Starts Before the Complaint",
+   "url": "https://hospitalitynet.org/editorial/4136186/hotel-software-gets-a-2027-security-deadline-business-travel-adds-21-million-arrivals-and-service-recovery-starts-before-the-complaint",
+   "summary": "WTTC는 2027년 국제 출장 입국자가 11.2% 늘어 2억660만명, 출장객 지출은 11.9% 늘어 2741억달러에 이를 것으로 전망했으며 중동은 42.4% 증가한 1230만명으로 내다봤습니다. CoStar 집계로 12월 6~12일 미국 호텔 RevPAR는 10.0% 올랐습니다. 12월 17일 확인된 Booking.com 본인확인 협력사 보안사고 등으로 호텔 소프트웨어 보안 대응이 2027년 과제로 꼽혔습니다.",
+   "source": "Hospitality Net",
+   "time": "12.22 00:17"
+  }
+ ]
+}
